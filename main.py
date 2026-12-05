@@ -13,15 +13,14 @@ import tempfile
 PITCH = (
     "The Understudy\n"
     "Every night the lead actor forgets a different scene, and only you \u2014 "
-    "the understudy who never rehearsed \u2014 can improvise the play back to "
+    "the understudy who never rehearsed \u2014 can improvise it back to "
     "life before the audience notices.\n"
-    "The curtain rises, the lead freezes mid-line, and in the first thirty "
-    "seconds you pick one of three whispered prompts, deliver the line, and "
-    "watch the scene either bloom or collapse around you.\n"
+    "The curtain rises, the lead freezes mid-line \u2014 and in the first "
+    "thirty seconds you pick one of three whispered prompts, deliver the "
+    "line, and watch the scene bloom or collapse around you.\n"
     "Each run the Forgotten Scene wheel picks a new scene to lose and a new "
     "heckler in the stalls, and every line you improvise is written into "
-    "the script \u2014 so the play you save tonight is never the play you "
-    "saved last night.\n"
+    "the script \u2014 so no two nights ever save the same play.\n"
 )
 
 OUTPUT_DIR = "/output"
